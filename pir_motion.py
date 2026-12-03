@@ -1,7 +1,8 @@
 """
 PIR sensor pin	CPX connection
+(from left to right on PIR)
 VCC	            VOUT
-OUT	            A6
+OUT	            A1
 GND	            GND
 
 Important: The HC-SR501 typically needs approximately 5V to operate, 
